@@ -29,7 +29,7 @@
     },
     "@soundor/icons-website#build": {
       "dependsOn": ["^build"],
-      "env": ["SITE_BASE_PATH"],
+      "env": ["SITE_BASE_PATH", "UMAMI_WEBSITE_ID"],
       "outputs": ["dist/**"]
     },
     "@soundor/icons-website#test": {
