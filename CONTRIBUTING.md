@@ -78,3 +78,11 @@ skip them silently.
 
 Update snapshots with `pnpm --filter @soundor/icons test -u` when a change to
 the output is intended, and say why in the pull request.
+
+## Releases and the website
+
+Add a changeset (`pnpm changeset`) with a package change. On `main`, the
+**Release** workflow opens a version pull request; merging it publishes to npm
+from the `npm-production` environment and deploys
+[icons.soundor.dev](https://icons.soundor.dev). A website-only change deploys
+with `gh workflow run website.yml -f ref=main`.
