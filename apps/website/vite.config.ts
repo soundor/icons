@@ -4,6 +4,7 @@ import react from '@vitejs/plugin-react';
 import { fumadocsMdx } from 'fumadocs-mdx/vite';
 import { defineConfig } from 'vite';
 
+import { analytics } from './plugins/analytics.ts';
 import { iconCatalog } from './plugins/icon-catalog.ts';
 
 const base = process.env.SITE_BASE_PATH || '/';
@@ -14,6 +15,7 @@ const base = process.env.SITE_BASE_PATH || '/';
 export default defineConfig({
   base,
   plugins: [
+    analytics(),
     iconCatalog(),
     fumadocsMdx(),
     tailwindcss(),
