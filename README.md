@@ -114,16 +114,6 @@ Contributions, bug reports, and ideas are welcome. Open an
 [issue](https://github.com/soundor/icons/issues) to discuss a change before a
 large pull request, and read [CONTRIBUTING.md](CONTRIBUTING.md).
 
-## Ecosystem
-
-| Project                                                     | Description                                                              |
-| ----------------------------------------------------------- | ------------------------------------------------------------------------ |
-| [Soundor](https://github.com/soundor/soundor)               | A framework for building audio plugins with React, TypeScript, and Rust. |
-| [Soundor Components](https://github.com/soundor/components) | A UI component library designed for audio applications.                  |
-| **Soundor Icons**                                           | Open-source icon collections for Soundor applications.                   |
-| [Soundor Orbit](https://github.com/soundor/orbit)           | A three-voice stereo delay.                                              |
-| [Soundor Prism](https://github.com/soundor/prism)           | A parametric equalizer with real-time spectrum analysis.                 |
-
 ## License & Branding
 
 Soundor Icons' own code is [MIT licensed](LICENSE). The icons stay under their
