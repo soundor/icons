@@ -45,9 +45,9 @@ catalog:
   # Material Symbols comes from its Git repository, pinned in
   # packages/icons/scripts/collections.ts.
   '@phosphor-icons/core': 2.1.1
-  '@tabler/icons': 3.52.0
+  '@tabler/icons': 3.53.0
   heroicons: 2.2.0
-  lucide-static: 1.77.0
+  lucide-static: 1.84.0
 
 catalogMode: strict
 engineStrict: true
