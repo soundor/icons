@@ -9,7 +9,9 @@ export default defineSoundorConfig({
     name: 'Soundor Icons consumer',
   },
   runtimes: [webRuntime()],
-  parameters: {
-    gain: { type: 'float32', label: 'Gain', min: 0, max: 1, default: 1 },
+  schema: {
+    parameters: {
+      gain: { type: 'float32', label: 'Gain', min: 0, max: 1, default: 1 },
+    },
   },
 });
