@@ -6,7 +6,7 @@ name: Icons changeset
 #
 # It generates the icons at the base and at the pull request's head, and turns
 # the difference into a bump and a description (packages/icons/scripts/
-# changeset.ts): major for removed or renamed icons, minor for added ones,
+# changeset.ts): minor for added, removed or renamed icons,
 # patch for any other change, no changeset when no icon changed. It commits
 # .changeset/icons-<number>.md to the Dependabot branch.
 #

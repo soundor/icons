@@ -1,9 +1,9 @@
 /**
  * Turns the generator's `--report` into a changeset, for the "Icons
  * changeset" workflow: prints `bump` and `body` in the format of
- * $GITHUB_OUTPUT. Removed or renamed icons are a major change, added icons a
- * minor one, anything else that changed an icon a patch; `none` when no icon
- * changed.
+ * $GITHUB_OUTPUT. Added, removed or renamed icons get a minor bump. Other
+ * icon changes get a patch; `none` when no icon changed. Major releases are
+ * an explicit maintainer decision.
  *
  *   node scripts/changeset.ts <report.json>
  */
@@ -42,9 +42,8 @@ function listed(names: readonly string[]): string {
   return [...valid.slice(0, MAX_LISTED), ...more].join('\n');
 }
 
-let bump: 'major' | 'minor' | 'patch' | 'none' = 'none';
-if (removed.length > 0) bump = 'major';
-else if (added.length > 0) bump = 'minor';
+let bump: 'minor' | 'patch' | 'none' = 'none';
+if (removed.length > 0 || added.length > 0) bump = 'minor';
 else if (report.files > 0) bump = 'patch';
 
 const sections = [
