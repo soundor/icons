@@ -53,7 +53,7 @@ app, with pnpm or npm (Yarn and bun are not supported):
 pnpm add @soundor/icons
 ```
 
-It needs React 19.3, and `@soundor/react` 0.22 in a Soundor plugin.
+It needs React 19.3, and `@soundor/react` 0.23 in a Soundor plugin.
 
 ```tsx
 import { Pause, Play } from '@soundor/icons/lucide';
