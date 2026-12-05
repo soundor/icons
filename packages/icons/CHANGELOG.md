@@ -1,5 +1,11 @@
 # @soundor/icons
 
+## 0.5.0
+
+### Minor Changes
+
+- 1badb3a: Require `@soundor/react` 0.23 in Soundor plugins. The peer remains optional for browser React projects.
+
 ## 0.4.0
 
 ### Minor Changes
