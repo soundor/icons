@@ -30,7 +30,7 @@ function Legal() {
         ; each icon keeps its collection’s{' '}
         <Link
           className={`underline underline-offset-2 ${link}`}
-          to="/docs/$"
+          to="/docs/$/"
           params={{ _splat: 'licensing' }}
         >
           license
@@ -60,10 +60,10 @@ export function SiteFooter() {
             and the browser.
           </p>
           <nav aria-label="Footer" className="flex flex-wrap gap-x-5 gap-y-2">
-            <Link className={link} to="/browse">
+            <Link className={link} to="/browse/">
               Browse
             </Link>
-            <Link className={link} to="/docs/$" params={{ _splat: '' }}>
+            <Link className={link} to="/docs/$/" params={{ _splat: '' }}>
               Docs
             </Link>
             <a className={link} href={repository}>

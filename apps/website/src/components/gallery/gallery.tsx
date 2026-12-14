@@ -224,7 +224,7 @@ export function Gallery() {
           Each collection keeps its own license.{' '}
           <Link
             className="underline underline-offset-2"
-            to="/docs/$"
+            to="/docs/$/"
             params={{ _splat: 'licensing' }}
           >
             Licensing

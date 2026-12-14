@@ -171,7 +171,7 @@ function HeroSearch() {
       onSubmit={(event) => {
         event.preventDefault();
         const q = text.trim();
-        void navigate({ to: '/browse', search: q ? { q } : {} });
+        void navigate({ to: '/browse/', search: q ? { q } : {} });
       }}
       className="relative mt-6 max-w-xl"
     >
@@ -236,7 +236,7 @@ function Home() {
                 {preview.map(([collection, name, Icon]) => (
                   <li key={`${collection}:${name}`}>
                     <Link
-                      to="/browse"
+                      to="/browse/"
                       search={{ icon: `${collection}:${name}` }}
                       title={`${name} · ${titles[collection]}`}
                       aria-label={`${name}, ${titles[collection]}`}
@@ -248,7 +248,7 @@ function Home() {
                 ))}
               </ul>
               <Link
-                to="/browse"
+                to="/browse/"
                 className={buttonVariants({
                   variant: 'outline',
                   className: 'mt-3 w-full gap-1.5 py-2.5',
@@ -274,7 +274,7 @@ function Home() {
               {collections.map((collection) => (
                 <Link
                   key={collection.id}
-                  to="/browse"
+                  to="/browse/"
                   search={{ c: collection.id }}
                   className="group rounded-xl border bg-fd-card p-4 transition-colors hover:bg-fd-accent"
                 >
@@ -327,7 +327,7 @@ function Home() {
                     variant: 'primary',
                     className: 'gap-1.5 px-4 py-2.5',
                   })}
-                  to="/docs/$"
+                  to="/docs/$/"
                   params={{ _splat: '' }}
                 >
                   Read the docs
