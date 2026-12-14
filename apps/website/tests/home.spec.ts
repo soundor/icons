@@ -30,7 +30,7 @@ test('opens a sample icon in the browser', async ({ page }) => {
     .getByRole('list', { name: 'A sample of the icons' })
     .getByRole('link', { name: 'Play, Lucide', exact: true })
     .click();
-  await expect(page).toHaveURL(/\/browse\?icon=lucide%3APlay$/);
+  await expect(page).toHaveURL(/\/browse\/\?icon=lucide%3APlay$/);
   await expect(
     page.getByTestId('details').getByRole('heading', { name: 'Play' }),
   ).toBeVisible();
@@ -39,7 +39,7 @@ test('opens a sample icon in the browser', async ({ page }) => {
 test('searches in the browser', async ({ page }) => {
   await page.getByRole('searchbox', { name: 'Search icons' }).fill('volume');
   await page.getByRole('button', { name: 'Search', exact: true }).click();
-  await expect(page).toHaveURL(/\/browse\?q=volume$/);
+  await expect(page).toHaveURL(/\/browse\/\?q=volume$/);
   await expect(page.getByTestId('result-count')).toHaveText(
     /icons for “volume”/,
   );
@@ -47,7 +47,7 @@ test('searches in the browser', async ({ page }) => {
 
 test('opens a collection in the browser', async ({ page }) => {
   await page.getByRole('link', { name: /^Heroicons/ }).click();
-  await expect(page).toHaveURL(/\/browse\?c=heroicons$/);
+  await expect(page).toHaveURL(/\/browse\/\?c=heroicons$/);
   await expect(page.getByTestId('result-count')).toHaveText(
     `${iconCountLabel(collectionCount('heroicons'))} in Heroicons`,
   );
