@@ -52,7 +52,6 @@ import { DynamicCodeBlock } from 'fumadocs-ui/components/dynamic-codeblock.core'
 import { buttonVariants } from 'fumadocs-ui/components/ui/button';
 import { HomeLayout } from 'fumadocs-ui/layouts/home';
 import { ArrowRight, Search } from 'lucide-react';
-import { useState } from 'react';
 import { collections } from 'virtual:icon-collections';
 
 import { codeOptions, tsxHighlighter } from '../components/highlighter';
@@ -163,14 +162,16 @@ function Install({ className }: { readonly className?: string }) {
 }
 
 function HeroSearch() {
-  const [text, setText] = useState('');
   const navigate = useNavigate();
   return (
     <form
       role="search"
+      action={`${import.meta.env.BASE_URL}browse/`}
       onSubmit={(event) => {
         event.preventDefault();
-        const q = text.trim();
+        const q = String(
+          new FormData(event.currentTarget).get('q') ?? '',
+        ).trim();
         void navigate({ to: '/browse/', search: q ? { q } : {} });
       }}
       className="relative mt-6 max-w-xl"
@@ -183,8 +184,7 @@ function HeroSearch() {
         />
         <input
           type="search"
-          value={text}
-          onChange={(event) => setText(event.target.value)}
+          name="q"
           placeholder="Search play, volume, arrow left…"
           autoComplete="off"
           spellCheck={false}
