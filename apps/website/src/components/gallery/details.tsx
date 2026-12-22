@@ -10,7 +10,7 @@ import { Check, Copy, ExternalLink, X } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import type { CollectionInfo, IconModule } from 'virtual:icon-collections';
 
-import { codeOptions, tsxHighlighter } from '../highlighter';
+import { tsxHighlighter } from '../highlighter';
 import { ColorPicker } from './color-picker';
 import { importSnippet, jsxSnippet, type Entry } from './search';
 
@@ -167,7 +167,6 @@ export function Details({
       </div>
       <DynamicCodeBlock
         highlighter={tsxHighlighter}
-        options={codeOptions}
         lang="tsx"
         code={`${importLine}\n\n${jsx}`}
         codeblock={{ className: 'mt-3 mb-0 text-xs' }}
