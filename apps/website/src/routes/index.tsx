@@ -54,7 +54,7 @@ import { HomeLayout } from 'fumadocs-ui/layouts/home';
 import { ArrowRight, Search } from 'lucide-react';
 import { collections } from 'virtual:icon-collections';
 
-import { codeOptions, tsxHighlighter } from '../components/highlighter';
+import { tsxHighlighter } from '../components/highlighter';
 import { SiteFooter } from '../components/site-footer';
 import { navLinks } from '../layout-options';
 
@@ -346,7 +346,6 @@ function Home() {
             </div>
             <DynamicCodeBlock
               highlighter={tsxHighlighter}
-              options={codeOptions}
               lang="tsx"
               code={usage}
               codeblock={{ title: 'transport.tsx', className: 'my-0' }}
