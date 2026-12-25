@@ -30,6 +30,7 @@ test('groups, transforms and opacity become a nested native scene', async () => 
         { transform: 'translate(2 2) rotate(45, 10, 10)', opacity: 0.5 },
         [
           ['circle', { cx: 10, cy: 10, r: 4 }],
+          ['polygon', { points: '4 12 8 16 4 20' }],
           ['rect', { x: 2, y: 2, width: 4, height: 4, fillOpacity: 0.2 }],
         ],
       ],
@@ -43,6 +44,7 @@ test('groups, transforms and opacity become a nested native scene', async () => 
     presentation: { opacity: 0.5 },
     children: [
       { type: 'circle', cx: 10, cy: 10, r: 4 },
+      { type: 'polygon', points: [4, 12, 8, 16, 4, 20] },
       {
         type: 'rect',
         x: 2,

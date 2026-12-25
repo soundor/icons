@@ -105,7 +105,7 @@ exports[`lucide BadgeExclamationPoint (lines) 1`] = `
 {
   "children": [
     {
-      "d": "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z",
+      "d": "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76",
       "type": "path",
     },
     {
@@ -151,11 +151,11 @@ exports[`lucide Database (ellipse and paths) 1`] = `
       "type": "ellipse",
     },
     {
-      "d": "M3 5V19A9 3 0 0 0 21 19V5",
+      "d": "M3 5v14a9 3 0 0 0 18 0V5",
       "type": "path",
     },
     {
-      "d": "M3 12A9 3 0 0 0 21 12",
+      "d": "M3 12a9 3 0 0 0 18 0",
       "type": "path",
     },
   ],
@@ -238,7 +238,7 @@ exports[`lucide Inbox (polyline) 1`] = `
       "type": "polyline",
     },
     {
-      "d": "M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z",
+      "d": "M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11",
       "type": "path",
     },
   ],
@@ -259,23 +259,12 @@ exports[`lucide Inbox (polyline) 1`] = `
 }
 `;
 
-exports[`lucide Navigation2 (polygon) 1`] = `
+exports[`lucide Navigation2 (renamed icon alias) 1`] = `
 {
   "children": [
     {
-      "points": [
-        12,
-        2,
-        19,
-        21,
-        12,
-        17,
-        5,
-        21,
-        12,
-        2,
-      ],
-      "type": "polygon",
+      "d": "M5.43 20.9a1 1 0 0 1-1.36-1.28l7-17a1 1 0 0 1 1.85 0l7 17a1 1 0 0 1-1.35 1.28l-5.28-2.5a3 3 0 0 0-2.58 0z",
+      "type": "path",
     },
   ],
   "presentation": {

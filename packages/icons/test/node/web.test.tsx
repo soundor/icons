@@ -66,6 +66,7 @@ test('groups, transforms and opacity render as nested elements', () => {
         { transform: 'translate(2 2) rotate(45, 10, 10)', opacity: 0.5 },
         [
           ['circle', { cx: 10, cy: 10, r: 4 }],
+          ['polygon', { points: '4 12 8 16 4 20' }],
           ['rect', { x: 2, y: 2, width: 4, height: 4, fillOpacity: 0.2 }],
         ],
       ],
@@ -73,6 +74,6 @@ test('groups, transforms and opacity render as nested elements', () => {
   );
   expect(Icon.displayName).toBe('Grouped');
   expect(renderToStaticMarkup(<Icon />)).toBe(
-    '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><g transform="translate(2 2) rotate(45, 10, 10)" opacity="0.5"><circle cx="10" cy="10" r="4"></circle><rect x="2" y="2" width="4" height="4" fill-opacity="0.2"></rect></g></svg>',
+    '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><g transform="translate(2 2) rotate(45, 10, 10)" opacity="0.5"><circle cx="10" cy="10" r="4"></circle><polygon points="4 12 8 16 4 20"></polygon><rect x="2" y="2" width="4" height="4" fill-opacity="0.2"></rect></g></svg>',
   );
 });
