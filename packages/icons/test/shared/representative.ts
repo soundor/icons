@@ -13,7 +13,7 @@ export const representative: readonly (readonly [
   ['lucide', 'Disc3', 'paths and circles'],
   ['lucide', 'Database', 'ellipse and paths'],
   ['lucide', 'Inbox', 'polyline'],
-  ['lucide', 'Navigation2', 'polygon'],
+  ['lucide', 'Navigation2', 'renamed icon alias'],
   ['lucide', 'BadgeExclamationPoint', 'lines'],
   ['lucide', 'Square', 'rounded rect'],
   ['tabler', 'PlayerPlay', 'stroked, invisible bounding box dropped'],
