@@ -70,3 +70,21 @@ test('fits the viewport', async ({ page }) => {
     await page.evaluate(() => document.documentElement.scrollWidth),
   ).toBeLessThanOrEqual(width);
 });
+
+test('missing docs keep the footer and link to the icon licenses', async ({
+  page,
+}) => {
+  const errors: string[] = [];
+  page.on('pageerror', (error) => errors.push(error.message));
+  const response = await page.goto('/docs/missing-guide/');
+  expect(response?.status()).toBe(404);
+  await expect(page.getByRole('heading', { name: '404' })).toBeVisible();
+  await expect(page).toHaveURL(/\/docs\/missing-guide\/$/);
+  const notices = page.getByRole('link', { name: 'Third-party notices' });
+  await notices.click();
+  await expect(page.locator('body')).toContainText(
+    'Third-party notices: icons.soundor.dev',
+  );
+  await expect(page.locator('body')).toContainText('material-symbols.txt');
+  expect(errors).toEqual([]);
+});
