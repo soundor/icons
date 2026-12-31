@@ -9,6 +9,7 @@ import { defineConfig } from 'vite';
 
 import { analytics } from './plugins/analytics.ts';
 import { iconCatalog } from './plugins/icon-catalog.ts';
+import { notices } from './plugins/notices.ts';
 
 const base = process.env.SITE_BASE_PATH || '/';
 
@@ -19,12 +20,15 @@ export default defineConfig({
   base,
   plugins: [
     analytics(),
+    notices(),
     iconCatalog(),
     fumadocsMdx(),
     tailwindcss(),
     tanstackStart({
       router: { basepath: base },
       pages: [
+        // GitHub Pages serves this file for missing URLs.
+        { path: '/404', prerender: { outputPath: '/404.html' } },
         { path: '/search-index.json' },
         { path: '/sitemap.xml' },
         { path: '/llms.txt' },
@@ -39,7 +43,8 @@ export default defineConfig({
         failOnError: true,
         // /browse?c=… and the like are one page: the gallery reads the URL in
         // the browser.
-        filter: ({ path }) => !path.includes('?'),
+        filter: ({ path }) =>
+          !path.includes('?') && !path.includes('/licenses/'),
       },
     }),
     react(),
